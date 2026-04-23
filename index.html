@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, My Love!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #0a192f;
+            --gold: #ffd700;
+            --soft-blue: #112240;
+            --text-white: #e6f1ff;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--primary-blue);
+            color: var(--text-white);
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        /* --- Header & Awal (Foto) --- */
+        .section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            border: 4px solid var(--gold);
+            object-fit: cover;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--gold);
+        }
+
+        /* --- Games Section --- */
+        .game-container {
+            background: var(--soft-blue);
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 500px;
+            width: 90%;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            margin: 20px 0;
+        }
+
+        .btn {
+            background: transparent;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 25px;
+            transition: 0.3s;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: var(--gold);
+            color: var(--primary-blue);
+        }
+
+        /* --- Game: Truth or Dare LDR --- */
+        #game-display {
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+
+        /* --- Gallery Section --- */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            width: 90%;
+            max-width: 800px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            filter: grayscale(30%);
+            transition: 0.5s;
+        }
+
+        .gallery img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.05);
+        }
+
+        /* --- Footer/Pesan --- */
+        .pesan-akhir {
+            max-width: 600px;
+            line-height: 1.8;
+            background: rgba(17, 34, 64, 0.8);
+            padding: 40px;
+            border-radius: 20px;
+            border-left: 5px solid var(--gold);
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: var(--gold);
+            top: -10px;
+        }
+    </style>
+</head>
+<body>
+
+    <section class="section">
+        <img src="fotoawall.jpeg.jpeg" alt="Foto Ganteng Dia" class="hero-img">
+        <h1>Happy Birthday, Sayang! 💙</h1>
+        <p>Scroll terus ke bawah yaa cintahhh </p>
+    </section>
+
+    <section class="section">
+        <h2>Truth or Dare: Edisi LDR ✈️</h2>
+        <div class="game-container">
+            <div id="game-display">Klik tombol di bawah buat mulai main!</div>
+            <button class="btn" onclick="getTruth()">Truth</button>
+            <button class="btn" onclick="getDare()">Dare</button>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Tebak Kata Lucu 🤔</h2>
+        <div class="game-container">
+            <p id="teka-teki">Apa bedanya kamu sama modem?</p>
+            <button class="btn" onclick="cekJawaban()">Lihat Jawaban</button>
+            <p id="jawaban" style="display:none; margin-top: 15px; color: var(--gold);">Kalau modem terhubung ke internet, kalau kamu terhubung ke hatiku. eakkk anjayyy!</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Kenangan Kita ✨</h2>
+        <div class="gallery">
+            <img src="foto kenangan 1.jpeg.jpeg" alt="Foto 1">
+            <img src="foto kenangan 2.jpeg.jpeg" alt="Foto 2">
+            <img src="fotokenangan3.jpeg.jpeg" alt="Foto 3">
+            <img src="fotokeangan4.jpeg.jpeg" alt="Foto 4">
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="pesan-akhir">
+            <h2>Untuk Cintaakuuu</h2>
+            <p>
+                Selamat ulang tahun untuk sayangkuu yang paling sabar ngadepin aku. 
+                Meskipun kita ga sering ketemuu,tapii doa aku selalu deket sama sayangg. 
+                maaff yaa sayang sering buat kesell,makasii udah selalu ada buat akuu.
+                Semoga di usia baru ini, sayang makin sukses, makin sayang sama aku, 
+                makin sabar sama aku, dan jangan cari cewe lain yaaa!!!
+                <br><br>
+                Aku seneng bisa sama sayangg . <i>love u always and all ways!</i> 💙
+            </p>
+            <p style="text-align: right; font-weight: bold;">- nadiicantikss</p>
+        </div>
+    </section>
+
+    <script>
+        // Data Game Truth or Dare
+        const truths = [
+            "Apa hal pertama yang kamu kangenin kalau kita lagi nggak telponan?",
+            "Jujur, siapa yang paling sering ngambek kalau kita LDR-an?",
+            "Apa mimpi terindah kamu tentang kita berdua?",
+            "Kalau aku tiba-tiba ada di depan rumah kamu sekarang, apa reaksi kamu?"
+        ];
+
+        const dares = [
+            "VC aku sekarang terus bilang 'I Love You' 10 kali tanpa ketawa!",
+            "Kirim pap muka paling kocak kamu ke WhatsApp aku!",
+            "Post foto aku di story kamu dengan caption paling bucin!",
+            "Nyanyiin lagu favorit kita lewat voice note!"
+        ];
+
+        function getTruth() {
+            const random = Math.floor(Math.random() * truths.length);
+            document.getElementById('game-display').innerText = truths[random];
+        }
+
+        function getDare() {
+            const random = Math.floor(Math.random() * dares.length);
+            document.getElementById('game-display').innerText = dares[random];
+        }
+
+        function cekJawaban() {
+            const x = document.getElementById("jawaban");
+            if (x.style.display === "none") {
+                x.style.display = "block";
+            } else {
+                x.style.display = "none";
+            }
+        }
+
+        // Efek Confetti Sederhana
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti');
+            confetti.style.left = Math.random() * 100 + "vw";
+            confetti.style.animationDuration = Math.random() * 3 + 2 + "s";
+            confetti.style.opacity = Math.random();
+            document.body.appendChild(confetti);
+            
+            setTimeout(() => { confetti.remove(); }, 5000);
+        }
+        setInterval(createConfetti, 300);
+    </script>
+</body>
+</html>
